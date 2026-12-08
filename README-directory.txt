@@ -1,0 +1,1 @@
+Phone directory: local snapshot of the 229 provided entries. SharePoint is the master. Update phone-directory.js from approved SharePoint data, retaining the name and extension fields. No automatic sync. Host only behind JRF internal access controls; do not publish this employee directory publicly. Preview is standalone and includes the snapshot.
